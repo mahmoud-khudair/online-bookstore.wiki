@@ -39,9 +39,8 @@ The purpose of this document is to establish the necessary requirements for the 
  - Administrators shall be able to manage user accounts.
 
 ## Non-Functional Requirements
-- HTTPS encryption, protection against common web security threats.
+- protection against common web security threats.
 - Fast loading times, efficient handling of concurrent user sessions.
-- Intuitive user interface accessible across devices.
 - 24/7 availability with minimal downtime.
 - Ability to handle increasing numbers of users and books.
 
