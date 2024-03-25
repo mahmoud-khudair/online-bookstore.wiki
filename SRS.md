@@ -24,22 +24,21 @@ The purpose of this document is to establish the necessary requirements for the 
 
 # 3. Specific Requirements
 ## Functional Requirements
-
-    - the User shall create accounts by providing necessary information.
-    - Passwords must be securely stored and encrypted.
-    - the User shall browse books by categories, authors, and genres.
-    - Each book listing includes title, author, cover image, and price.
-    - the User shall search for books by title, author, or keyword.
-    - Search results should be relevant and displayed in a user-friendly manner.
-    - the User shall be able to add books to their shopping cart.
-    - the User shall be able to view and manage items in their cart before proceeding to checkout.
-    - Checkout process includes collecting shipping information and payment details.
-    - Orders are confirmed via email.
-    - the User shall be able to edit their profile information.
-    - Users can change their passwords and request password resets.
-    - Administrators shall be able to add, edit, and remove books from the inventory.
-    - Administrators shall be able to view and manage orders.
-    - Administrators shall be able to manage user accounts.
+ - the User shall create accounts by providing necessary information.
+ - Passwords must be securely stored and encrypted.
+ - the User shall browse books by categories, authors, and genres.
+ - Each book listing includes title, author, cover image, and price.
+ - the User shall search for books by title, author, or keyword.
+ - Search results should be relevant and displayed in a user-friendly manner.
+ - the User shall be able to add books to their shopping cart.
+ - the User shall be able to view and manage items in their cart before proceeding to checkout.
+ - Checkout process includes collecting shipping information and payment details.
+ - Orders are confirmed via email.
+ - the User shall be able to edit their profile information.
+ - Users can change their passwords and request password resets.
+ - Administrators shall be able to add, edit, and remove books from the inventory.
+ - Administrators shall be able to view and manage orders.
+ - Administrators shall be able to manage user accounts.
 
 ## Non-Functional Requirements
 - HTTPS encryption, protection against common web security threats.
