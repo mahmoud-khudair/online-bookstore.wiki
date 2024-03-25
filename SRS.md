@@ -18,18 +18,6 @@ The purpose of this document is to establish the necessary requirements for the 
 
 # 2. Overall Description
 - **Product Perspective**: Standalone platform accessible via web browsers.
-- **Product Features**:
-    - User registration and authentication.
-    - Browsing books by categories, authors, and genres.
-    - Searching for books by title, author, or keyword.
-    - Viewing book details including title, author, description, price, and availability.
-    - Adding books to a shopping cart.
-    - Managing shopping cart contents (e.g., update quantities, remove items).
-    - Checkout process for purchasing books.
-    - Payment integration (e.g., credit/debit cards, PayPal).
-    - Order history and tracking.
-    - User account management (e.g., profile editing, password reset).
-    - Admin panel for managing books, orders, and user accounts.
 - **User Classes and Characteristics**:
     - Customers
     - Administrators
@@ -69,5 +57,16 @@ The purpose of this document is to establish the necessary requirements for the 
 - Compatibility with modern web browsers.
 - Development using scalable and maintainable technologies.
 
-
+# 6. Assumptions
+    - User registration and authentication.
+    - Browsing books by categories, authors, and genres.
+    - Searching for books by title, author, or keyword.
+    - Viewing book details including title, author, description, price, and availability.
+    - Adding books to a shopping cart.
+    - Managing shopping cart contents (e.g., update quantities, remove items).
+    - Checkout process for purchasing books.
+    - Payment integration (e.g., credit/debit cards, PayPal).
+    - Order history and tracking.
+    - User account management (e.g., profile editing, password reset).
+    - Admin panel for managing books, orders, and user accounts.
 
