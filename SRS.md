@@ -24,34 +24,29 @@ The purpose of this document is to establish the necessary requirements for the 
 
 # 3. Specific Requirements
 ## Functional Requirements
-1. **User Registration**
-    - Users can create accounts by providing necessary information (e.g., name, email, password).
+
+    - the User shall create accounts by providing necessary information.
     - Passwords must be securely stored and encrypted.
-2. **Browsing Books**
-    - Users can browse books by categories, authors, and genres.
+    - the User shall browse books by categories, authors, and genres.
     - Each book listing includes title, author, cover image, and price.
-3. **Searching Books**
-    - Users can search for books by title, author, or keyword.
+    - the User shall search for books by title, author, or keyword.
     - Search results should be relevant and displayed in a user-friendly manner.
-4. **Adding to Cart and Checkout**
-    - Users can add books to their shopping cart.
-    - Users can view and manage items in their cart before proceeding to checkout.
+    - the User shall be able to add books to their shopping cart.
+    - the User shall be able to view and manage items in their cart before proceeding to checkout.
     - Checkout process includes collecting shipping information and payment details.
     - Orders are confirmed via email.
-5. **User Account Management**
-    - Users can edit their profile information.
+    - the User shall be able to edit their profile information.
     - Users can change their passwords and request password resets.
-6. **Admin Panel**
-    - Administrators can add, edit, and remove books from the inventory.
-    - Administrators can view and manage orders.
-    - Administrators can manage user accounts (e.g., approve registrations, reset passwords).
+    - Administrators shall be able to add, edit, and remove books from the inventory.
+    - Administrators shall be able to view and manage orders.
+    - Administrators shall be able to manage user accounts.
 
 ## Non-Functional Requirements
-- **Security**: HTTPS encryption, protection against common web security threats.
-- **Performance**: Fast loading times, efficient handling of concurrent user sessions.
-- **Usability**: Intuitive user interface accessible across devices.
-- **Reliability**: 24/7 availability with minimal downtime.
-- **Scalability**: Ability to handle increasing numbers of users and books.
+- HTTPS encryption, protection against common web security threats.
+- Fast loading times, efficient handling of concurrent user sessions.
+- Intuitive user interface accessible across devices.
+- 24/7 availability with minimal downtime.
+- Ability to handle increasing numbers of users and books.
 
 # 5. System Requirements
 - Compatibility with modern web browsers.
