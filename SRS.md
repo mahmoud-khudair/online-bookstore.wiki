@@ -4,8 +4,8 @@
 - [Specific Requirements](#3-specific-requirements)
 - [Functional Requirements](#31-functional-requirements)
 - [Non-Functional Requirements](#32-non-functional-requirements)
-- [External Interface Requirements](#4-external-interface-requirements)
 - [System Requirements](#5-system-requirements)
+- [Quality Attributes](#6-Quality-Attributes)
 
 
 
