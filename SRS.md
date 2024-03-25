@@ -57,7 +57,7 @@ The purpose of this document is to establish the necessary requirements for the 
 - Compatibility with modern web browsers.
 - Development using scalable and maintainable technologies.
 
-# 6. Assumptions
+# 6. Quality Attributes
     - User registration and authentication.
     - Browsing books by categories, authors, and genres.
     - Searching for books by title, author, or keyword.
