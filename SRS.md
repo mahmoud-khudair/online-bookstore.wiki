@@ -65,11 +65,6 @@ The purpose of this document is to establish the necessary requirements for the 
 - **Reliability**: 24/7 availability with minimal downtime.
 - **Scalability**: Ability to handle increasing numbers of users and books.
 
-# 4. External Interface Requirements
-- **User Interfaces**: Web-based interfaces for customers and administrators.
-- **Hardware Interfaces**: Standard web server hardware.
-- **Software Interfaces**: Integration with external services for payment processing and shipping.
-
 # 5. System Requirements
 - Compatibility with modern web browsers.
 - Development using scalable and maintainable technologies.
