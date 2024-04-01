@@ -1,9 +1,8 @@
 # Table of Contents
 - [Introduction](#1-introduction)
-- [Functional Requirements](#31-functional-requirements)
-- [Non-Functional Requirements](#32-non-functional-requirements)
-- [constraints](#5-constraints)
-- [Quality Attributes](#6-Quality-Attributes)
+- [Functional Requirements](#2-functional-requirements)
+- [Quality attributes](#3-Quality attributes)
+- [constraints](#4-constraints)
 
 
 
@@ -16,7 +15,7 @@ The purpose of this document is to establish the necessary requirements for the 
 
 
 
-# 3. Functional Requirements
+# 2. Functional Requirements
  - the User shall create accounts by providing necessary information.
  - the User shall browse books by categories, authors, and genres.
  - Each book listing includes title, author, cover image, and price.
@@ -31,26 +30,13 @@ The purpose of this document is to establish the necessary requirements for the 
  - Administrators shall be able to view and manage orders.
  - Administrators shall be able to manage user accounts.
 
-# 4. Non-Functional Requirements
+# 3. Quality attributes 
 - protection against common web security threats.
 - Fast loading times, efficient handling of concurrent user sessions.
 - 24/7 availability with minimal downtime.
 - Ability to handle increasing numbers of users and books.
 
-# 5. constraints
+# 4. constraints
 - Compatibility with modern web browsers.
 - Development using scalable and maintainable technologies.
-
-# 6. Quality Attributes
- - User registration and authentication.
- - Browsing books by categories, authors, and genres.
- - Searching for books by title, author, or keyword.
- - Viewing book details including title, author, description, price, and availability.
- - Adding books to a shopping cart.
- - Managing shopping cart contents 
- - Checkout process for purchasing books.
- - Payment integration 
- - Order history and tracking.
- - User account management 
- - Admin panel for managing books, orders, and user accounts.
 
