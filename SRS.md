@@ -15,8 +15,8 @@ The primary aim of this document is for the creation of an online bookstore plat
 The purpose of this document is to establish the necessary requirements for the development of an online bookstore platform.
 
 
-# 3. Specific Requirements
-## Functional Requirements
+
+#3- Functional Requirements
  - the User shall create accounts by providing necessary information.
  - the User shall browse books by categories, authors, and genres.
  - Each book listing includes title, author, cover image, and price.
@@ -37,7 +37,7 @@ The purpose of this document is to establish the necessary requirements for the 
 - 24/7 availability with minimal downtime.
 - Ability to handle increasing numbers of users and books.
 
-# 5. System Requirements
+# 5. constraints
 - Compatibility with modern web browsers.
 - Development using scalable and maintainable technologies.
 
