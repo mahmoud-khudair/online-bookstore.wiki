@@ -42,4 +42,9 @@ The purpose of this document is to establish the necessary requirements for the 
 
 # 5. Actors and Roles
 - admins: managing the website availability.
-- costumer: people who are interested in buying books    
+- costumer: people who are interested in buying books  
+
+# 6. Assumptions
+- the user has an internet connection
+- the user has an online payment method 
+- the user is interested in reading books   
