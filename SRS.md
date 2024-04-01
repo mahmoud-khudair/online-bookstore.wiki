@@ -1,10 +1,8 @@
 # Table of Contents
 - [Introduction](#1-introduction)
-- [Overall Description](#2-overall-description)
-- [Specific Requirements](#3-specific-requirements)
 - [Functional Requirements](#31-functional-requirements)
 - [Non-Functional Requirements](#32-non-functional-requirements)
-- [System Requirements](#5-system-requirements)
+- [constraints](#5-constraints)
 - [Quality Attributes](#6-Quality-Attributes)
 
 
@@ -16,11 +14,6 @@ The primary aim of this document is for the creation of an online bookstore plat
 
 The purpose of this document is to establish the necessary requirements for the development of an online bookstore platform.
 
-# 2. Overall Description
-- **Product Perspective**: Standalone platform accessible via web browsers.
-- **User Classes and Characteristics**:
-    - Customers
-    - Administrators
 
 # 3. Specific Requirements
 ## Functional Requirements
