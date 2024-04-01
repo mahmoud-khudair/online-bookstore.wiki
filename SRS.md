@@ -3,7 +3,7 @@
 - [Functional Requirements](#2-functional-requirements)
 - [Quality attributes](#3-Quality-attributes)
 - [constraints](#4-constraints)
-
+- [Actors and Roles](#5-Actors-and-Roles)
 
 
 
@@ -40,3 +40,6 @@ The purpose of this document is to establish the necessary requirements for the 
 - Compatibility with modern web browsers.
 - Development using scalable and maintainable technologies.
 
+# 5. Actors and Roles
+- admins: managing the website availability.
+- costumer: people who are interested in buying books    
