@@ -16,7 +16,7 @@ The purpose of this document is to establish the necessary requirements for the 
 
 
 
-#3- Functional Requirements
+# 3. Functional Requirements
  - the User shall create accounts by providing necessary information.
  - the User shall browse books by categories, authors, and genres.
  - Each book listing includes title, author, cover image, and price.
