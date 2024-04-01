@@ -4,7 +4,7 @@
 - [Quality attributes](#3-Quality-attributes)
 - [constraints](#4-constraints)
 - [Actors and Roles](#5-Actors-and-Roles)
-
+- [Assumptions](#6-Assumptions)
 
 
 # 1. Introduction
