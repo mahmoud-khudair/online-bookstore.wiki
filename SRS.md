@@ -5,7 +5,7 @@
 - [constraints](#4-constraints)
 - [Actors and Roles](#5-Actors-and-Roles)
 - [Assumptions](#6-Assumptions)
-
+- [Use-Case-Diagram](#7-Use-Case-Diagram)
 
 # 1. Introduction
 The objective of this document is to provide an overview of the steps for the development of an online bookstore platform. The scope of this project is to preview the functionalities that enable users to effortlessly navigate, explore, and acquire books through an online store
@@ -45,3 +45,5 @@ The primary aim of this document is for the creation of an online bookstore plat
 - the user has an internet connection
 - the user has an online payment method 
 - the user is interested in reading books   
+
+# 7. Use-Case-Diagram
