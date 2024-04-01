@@ -8,11 +8,8 @@
 
 
 # 1. Introduction
-The objective of this document is to provide an overview of the steps for the development of an online bookstore platform. The scope of this project encompasses the provision of functionalities that enable users to effortlessly navigate, explore, and acquire books through an online store
+The objective of this document is to provide an overview of the steps for the development of an online bookstore platform. The scope of this project is to preview the functionalities that enable users to effortlessly navigate, explore, and acquire books through an online store
 The primary aim of this document is for the creation of an online bookstore platform.
-
-The purpose of this document is to establish the necessary requirements for the development of an online bookstore platform.
-
 
 
 # 2. Functional Requirements
