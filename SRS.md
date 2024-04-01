@@ -31,7 +31,7 @@ The purpose of this document is to establish the necessary requirements for the 
  - Administrators shall be able to view and manage orders.
  - Administrators shall be able to manage user accounts.
 
-## Non-Functional Requirements
+# 4. Non-Functional Requirements
 - protection against common web security threats.
 - Fast loading times, efficient handling of concurrent user sessions.
 - 24/7 availability with minimal downtime.
