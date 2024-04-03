@@ -6,6 +6,9 @@
 - [Actors and Roles](#5-Actors-and-Roles)
 - [Assumptions](#6-Assumptions)
 - [Use-Case-Diagram](#7-Use-Case-Diagram)
+- [Context Diagram](#8 Context-Diagram)
+
+
 
 # 1. Introduction
 The objective of this document is to provide an overview of the steps for the development of an online bookstore platform. The scope of this project is to preview the functionalities that enable users to effortlessly navigate, explore, and acquire books through an online store
@@ -49,3 +52,7 @@ The primary aim of this document is for the creation of an online bookstore plat
 # 7. Use-Case-Diagram
 
 <img src ="https://github.com/mahmoud-khudair/online-bookstore/blob/main/Screenshot%202024-04-01%20130001.png">
+
+
+# 8. Context Diagram
+<img src=
