@@ -30,7 +30,9 @@ A database such as using SQL to manage book information and orders
 
 * **Database**: The database component stores all information and data for the library, including book details, consumer information, and order history. It is designed using a database schema, with tables for books, users and orders.
 ## 2.3 Interaction
-
+The user interacts with the application, for example searching for a book, adding a book to the shopping cart, and the user interface sends requests to the application.
+This request is then processed by a server-side application, which queries the database to obtain book information.
+The server then sends the response to the application, thus updating the user interface or application to display the results of the consumer's additions.
 
 # 4. Data Design
 screen shot
