@@ -35,4 +35,4 @@ This request is then processed by a server-side application, which queries the d
 The server then sends the response to the application, thus updating the user interface or application to display the results of the consumer's additions.
 
 # 4. Data Design
-screen shot
+[screen shot](https://github.com/mahmoud-khudair/online-bookstore/blob/main/erd_online%20bookstore.png?raw=true)
