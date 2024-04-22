@@ -36,4 +36,4 @@ The server then sends the response to the application, thus updating the user in
 
 # 4. Data Design
 
-erd_online bookstore.png
+<img src ="https://github.com/mahmoud-khudair/online-bookstore/blob/main/erd_online%20bookstore.png?raw=true">
