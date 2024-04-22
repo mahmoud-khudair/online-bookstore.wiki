@@ -18,11 +18,17 @@ Enabling the customer to manage his account, obtain the book catalog and shoppin
 # 2. System architecture
 
 ## 2.1 Overview 
+
 The online book selling system works, where the consumer interacts with the application or browser for selling books online.
 The system uses the web application workflow to communicate with the consumer's request and return the request to him
 A database such as using SQL to manage book information and orders
+
 ## 2.2 Components
 
+### Elements:
+* **User Interface**: The user interface component includes the front end of browsers and applications, and the consumer can see books, search for books, and manage personal accounts. The interface is designed using html, css and a front-end framework
+
+* **Database**: The database component stores all information and data for the library, including book details, consumer information, and order history. It is designed using a database schema, with tables for books, users and orders.
 ## 2.3 Interaction
 
 
