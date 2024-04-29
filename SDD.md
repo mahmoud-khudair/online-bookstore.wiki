@@ -34,6 +34,22 @@ The user interacts with the application, for example searching for a book, addin
 This request is then processed by a server-side application, which queries the database to obtain book information.
 The server then sends the response to the application, thus updating the user interface or application to display the results of the consumer's additions.
 
+# 3. Design Patterns and Principles
+* **Observer Pattern**:The Observer pattern establishes a one-to-many dependency between objects, allowing multiple observers to be notified of changes in a subject . This is useful for real-time updates and notifications to customers.
+
+* **Singleton Pattern**:The Singleton pattern ensures that a class has only one instance and provides a global point of access to that instance. This can be useful for managing resources such as database connections or user sessions in a fitness tracker website.
+
 # 4. Data Design
 
 <img src ="https://github.com/mahmoud-khudair/online-bookstore/blob/main/erd_online%20bookstore.png?raw=true">
+
+
+# 6. dependency
+
+* **External Libraries:** 
+
+
+* **Services**
+1. Shipping company 
+2. online payment API
+3. Cloud Serves
