@@ -46,7 +46,7 @@ The server then sends the response to the application, thus updating the user in
 # 5. user interface
 <img src =https://github.com/mahmoud-khudair/online-bookstore/blob/main/UI.PNG>
 
-
+<img src =https://github.com/mahmoud-khudair/online-bookstore/blob/main/seqdia.png>
 # 6. dependency
 
 * **External Libraries:** 
