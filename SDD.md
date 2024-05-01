@@ -27,7 +27,7 @@ A database such as using SQL to manage book information and orders
 
 ### Elements:
 <img src =https://github.com/mahmoud-khudair/online-bookstore/blob/main/Capture.PNG>
-## 2.3 Interaction
+### 2.3 Interaction
 <img src =https://github.com/mahmoud-khudair/online-bookstore/blob/main/seqdia.png>
 
 # 3. Design Patterns and Principles
