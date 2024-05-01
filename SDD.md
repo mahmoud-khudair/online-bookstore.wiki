@@ -26,9 +26,7 @@ A database such as using SQL to manage book information and orders
 ## 2.2 Components
 
 ### Elements:
-* **User Interface**: The user interface component includes the front end of browsers and applications, and the consumer can see books, search for books, and manage personal accounts. The interface is designed using html, css and a front-end framework
-
-* **Database**: The database component stores all information and data for the library, including book details, consumer information, and order history. It is designed using a database schema, with tables for books, users and orders.
+<img src =https://github.com/mahmoud-khudair/online-bookstore/blob/main/Capture.PNG>
 ## 2.3 Interaction
 <img src =https://github.com/mahmoud-khudair/online-bookstore/blob/main/seqdia.png>
 
