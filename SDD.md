@@ -33,9 +33,9 @@ A database such as using SQL to manage book information and orders
 <img src =https://github.com/mahmoud-khudair/online-bookstore/blob/main/seqdia.png>
 
 # 3. Design Patterns and Principles
-* **Observer Pattern**:The Observer pattern establishes a one-to-many dependency between objects, allowing multiple observers to be notified of changes in a subject . This is useful for real-time updates and notifications to customers.
+* **Single responsibility**:every class has only one responsibility to avoid high coupling and to make it easy to edit (remove / add ) features 
 
-* **Singleton Pattern**:The Singleton pattern ensures that a class has only one instance and provides a global point of access to that instance. This can be useful for managing resources such as database connections or user sessions in a fitness tracker website.
+
 
 # 4. Data Design
 
