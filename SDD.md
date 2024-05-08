@@ -29,7 +29,7 @@ A database such as using SQL to manage book information and orders
 <img src =https://github.com/mahmoud-khudair/online-bookstore/blob/main/Capture.PNG>
 
 ### 2.3 Interaction
-<img src =https://github.com/mahmoud-khudair/online-bookstore/blob/main/seqdia.png>
+<img src =https://github.com/mahmoud-khudair/online-bookstore/blob/main/sequancedia.PNG>
 
 # 3. Design Patterns and Principles
 * **Single responsibility**:every class has only one responsibility to avoid high coupling and to make it easy to edit (remove / add ) features 
