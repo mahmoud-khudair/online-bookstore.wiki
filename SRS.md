@@ -51,7 +51,7 @@ The primary aim of this document is for the creation of an online bookstore plat
 
 # 7. Use-Case-Diagram
 
-<img src ="https://github.com/mahmoud-khudair/online-bookstore/blob/main/Screenshot%202024-04-01%20130001.png">
+<img src ="https://github.com/mahmoud-khudair/online-bookstore/blob/main/usecase.PNG">
 
 
 # 8. Context Diagram
