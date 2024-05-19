@@ -41,31 +41,44 @@ This guide is intended for all users of the online bookstore platform, including
 ### Detailed Explanations of Each Major Feature
 - **User Registration and Login:**
   - **Step 1:** Click on the "Sign Up" button.
+![Screenshot 2024-05-19 223609](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/bf41f7d3-1aea-44b1-92f5-c23ed689cd8d)
+
   - **Step 2:** Fill (name, email, password).
+![Screenshot 2024-05-19 223704](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/be217168-cfbf-49f2-ba24-3c80eee2fefe)
+
   - **Step 3:** Click "Register" to create an account.
+![Screenshot 2024-05-19 223747](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/ab7e608f-e0b5-4b9a-bdd6-5d60a3cf5a38)
+
   - **Step 4:** Log in using your email and password.
+![Screenshot 2024-05-19 223704](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/39b0f5ab-5e1b-457b-ae0b-b74fe33e618d)
+
 - **Browsing and Searching Books:**
   - Use the search bar to find books by the title.
+![Screenshot 2024-05-19 223835](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/158060a0-aa92-4dc6-88a6-db3bba340551)
+
   - Browse books by categories, authors, and genres via the sidebar.
+![Screenshot 2024-05-19 223905](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/a692ac8e-a188-48cc-821e-3be83dd05a66)
+
 - **Managing the Shopping Cart:**
   - Add books to the cart using the "Add to Cart" button.
+![Screenshot 2024-05-19 223938](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/ec17faa0-6089-4074-abad-87c3ffa19a77)
+
   - View the cart by clicking on the cart icon.
+![Screenshot 2024-05-19 224017](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/20f0b940-2017-47d6-bad7-ed3ddd89ace1)
+
   - Remove items.
-- **Checkout Process:**
-  - Click on the cart icon and proceed to checkout.
-  - Enter shipping information and payment details.
-  - Review and confirm order.
+![Screenshot 2024-05-19 224053](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/a5cc7145-8a43-483c-8347-01ed1ac4b954)
 
 ### Guides for Using Specific Functions
 - **Editing User Profile:**
   - **Step 1:** Click on the profile icon.
+![Screenshot 2024-05-19 224242](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/a96d38c1-2614-4afb-bc9b-6fd1494c3134)
+
   - **Step 2:** Select "Edit Profile."
+![Screenshot 2024-05-19 224317](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/6723ead6-6d60-4d3e-b310-8c0515081935)
+
   - **Step 3:** Update personal information and save changes.
-- **Admin Adding New Books:**
-  - **Step 1:** Log in as an administrator.
-  - **Step 2:** Navigate to the "Admin Dashboard."
-  - **Step 3:** Click "Add New Book" and fill in the required details.
-  - **Step 4:** Save the new book to the inventory.
+![Screenshot 2024-05-19 223435](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/675a98b6-d80d-4b71-ad49-7cb94e7568d6)
 
 ## 4. Data Input and Output
 
