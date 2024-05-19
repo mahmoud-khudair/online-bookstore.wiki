@@ -1,5 +1,5 @@
 # Online Bookstore User Guide
-# Table of Contents
+
 - [Introduction](#1-Introduction)
 - [User Interface Overview](#2-User-Interface-Overview)
 - [Features](#3-Features)
