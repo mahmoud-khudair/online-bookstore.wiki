@@ -40,13 +40,13 @@ This guide is intended for all users of the online bookstore platform, including
 - **Managing the Shopping Cart:**
   - Add books to the cart using the "Add to Cart" button.
   - View the cart by clicking on the cart icon.
-  - Remove items or adjust quantities as needed.
+  - Remove items.
 - **Checkout Process:**
   - Click on the cart icon and proceed to checkout.
   - Enter shipping information and payment details.
-  - Review and confirm the order.
+  - Review and confirm order.
 
-### Step-by-Step Guides for Using Specific Functions
+### Guides for Using Specific Functions
 - **Editing User Profile:**
   - **Step 1:** Click on the profile icon.
   - **Step 2:** Select "Edit Profile."
@@ -60,10 +60,10 @@ This guide is intended for all users of the online bookstore platform, including
 ## Data Input and Output
 
 ### Explanation of Data Input Methods
-- **Manual Data Entry:** Users input information via forms (e.g., registration, profile updates, book details).
+- **Manual Data Entry:** Users input information (e.g., registration, profile updates, book details).
 - **File Uploads:** Admins can upload files for data.
 
-### Details on Exporting or Saving Data
+### Details on Exporting or Save Data
 - **Exporting Orders:** Admins can export order details to CSV format for record-keeping.
 - **Saving Profile Information:** Users can save changes to their profile information directly from the profile settings page.
 
@@ -79,7 +79,7 @@ This guide is intended for all users of the online bookstore platform, including
 - **Can I track my order?**
   - Yes, you can view your order status in the "My Orders" section of your profile.
 
-## Tips and Best Practices
+## Tips
 
 ### Suggestions for Efficient Use of the Software
 - **Use Advanced Search Filters:** Narrow down search results by applying filters for categories, authors, and price ranges.
