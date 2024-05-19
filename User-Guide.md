@@ -21,7 +21,7 @@ The purpose of this user guide is to help users understand and effectively use t
 ### Target Audience and Prerequisites
 This guide is intended for all users of the online bookstore platform, including customers and administrators. Prerequisites include basic computer literacy and familiarity with web browsing.
 
-## User Interface Overview
+##  2. User Interface Overview
 
 ### Description of the Main Interface Elements
 - **Header:** Contains the site logo, search bar, and navigation links (Home, Categories, Cart, Profile).
@@ -36,7 +36,7 @@ This guide is intended for all users of the online bookstore platform, including
 - **Add to Cart Button:** Adds selected books to the shopping cart.
 
 
-## Features
+## 3. Features
 
 ### Detailed Explanations of Each Major Feature
 - **User Registration and Login:**
@@ -67,7 +67,7 @@ This guide is intended for all users of the online bookstore platform, including
   - **Step 3:** Click "Add New Book" and fill in the required details.
   - **Step 4:** Save the new book to the inventory.
 
-## Data Input and Output
+## 4. Data Input and Output
 
 ### Explanation of Data Input Methods
 - **Manual Data Entry:** Users input information (e.g., registration, profile updates, book details).
@@ -77,7 +77,7 @@ This guide is intended for all users of the online bookstore platform, including
 - **Exporting Orders:** Admins can export order details to CSV format for record-keeping.
 - **Saving Profile Information:** Users can save changes to their profile information directly from the profile settings page.
 
-## FAQs
+## 5. FAQs
 
 ### Common Issues and Solutions
 - **Login Problems:** Ensure the email and password are correct. Use the "Forgot Password" feature to reset the password.
@@ -89,7 +89,7 @@ This guide is intended for all users of the online bookstore platform, including
 - **Can I track my order?**
   - Yes, you can view your order status in the "My Orders" section of your profile.
 
-## Tips
+## 6. Tips
 
 ### Suggestions for Efficient Use of the Software
 - **Use Advanced Search Filters:** Narrow down search results by applying filters for categories, authors, and price ranges.
@@ -99,7 +99,7 @@ This guide is intended for all users of the online bookstore platform, including
 - **Bookmark Frequently Visited Pages:** Save links to categories or authors you frequently browse for quick access.
 - **Enable Notifications:** Opt-in for email notifications to receive updates on new arrivals and promotions.
 
-## Security
+## 6. Security
 
 ### Information on User Roles and Permissions
 - **Customers:** Can browse books, make purchases, and manage their profiles.
@@ -109,7 +109,7 @@ This guide is intended for all users of the online bookstore platform, including
 - **Two-Factor Authentication:** Enable two-factor authentication for an added layer of security.
 - **Secure Password Practices:** Use strong, unique passwords for your account.
 
-## Support and Contact 
+## 7. Support and Contact 
 
 ### Contact Details 
 - **Email:** admin@gmail.com
@@ -121,7 +121,7 @@ This guide is intended for all users of the online bookstore platform, including
 - **Documentation:** [User Documentation](https://docs.example.com)
 - **FAQs:** [Frequently Asked Questions](https://faq.example.com)
 
-## Glossary
+## 8. Glossary
 
 ### Definitions of Key Terms
 - **Admin:** A user with full acsses in the platform.
