@@ -1,4 +1,4 @@
-# Table of Contents
+# SRS
 - [Introduction](#1-introduction)
 - [Functional Requirements](#2-functional-requirements)
 - [Quality attributes](#3-Quality-attributes)
