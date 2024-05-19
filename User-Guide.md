@@ -99,14 +99,14 @@ This guide is intended for all users of the online bookstore platform, including
 - **Two-Factor Authentication:** Enable two-factor authentication for an added layer of security.
 - **Secure Password Practices:** Use strong, unique passwords for your account.
 
-## Support and Contact Information
+## Support and Contact 
 
-### Contact Details for Customer Support
+### Contact Details 
 - **Email:** admin@gmail.com
 - **Phone:** 07-777-88-999
 
 
-### Links to Online Resources, Forums, or Community Support
+### Links to Online Resources or Community Support
 - **User Forums:** [Online Bookstore Forums](https://forums.example.com)
 - **Documentation:** [User Documentation](https://docs.example.com)
 - **FAQs:** [Frequently Asked Questions](https://faq.example.com)
