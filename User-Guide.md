@@ -1,4 +1,14 @@
 # Online Bookstore User Guide
+# Table of Contents
+- [Introduction](#1-Introduction)
+- [User Interface Overview](#2-User-Interface-Overview)
+- [Features](#3-Features)
+- [Data Input and Output](#4-Data-Input-and-Output)
+- [FAQs](#5-FAQs)
+- [Tips](#6-Tips)
+- [Security](#7-Security)
+- [Support and Contact](#8-Support-and-Contact)
+- [Glossary](#9-Glossary)
 
 ## Introduction
 
@@ -26,7 +36,7 @@ This guide is intended for all users of the online bookstore platform, including
 - **Add to Cart Button:** Adds selected books to the shopping cart.
 
 
-## Features and Functionality
+## Features
 
 ### Detailed Explanations of Each Major Feature
 - **User Registration and Login:**
@@ -89,7 +99,7 @@ This guide is intended for all users of the online bookstore platform, including
 - **Bookmark Frequently Visited Pages:** Save links to categories or authors you frequently browse for quick access.
 - **Enable Notifications:** Opt-in for email notifications to receive updates on new arrivals and promotions.
 
-## User Permissions and Security
+## Security
 
 ### Information on User Roles and Permissions
 - **Customers:** Can browse books, make purchases, and manage their profiles.
