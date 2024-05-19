@@ -19,7 +19,7 @@ This user guide provides detailed instructions on how to use the online bookstor
 The purpose of this user guide is to help users understand and effectively use the online bookstore platform. It provides step-by-step instructions, troubleshooting tips, and best practices for a seamless user experience.
 
 ### Target Audience and Prerequisites
-This guide is intended for all users of the online bookstore platform, including customers and administrators. Prerequisites include basic computer literacy and familiarity with web browsing.
+This guide is intended for all users of the online bookstore platform, including customers and administrators. 
 
 ##  2. User Interface Overview
 
