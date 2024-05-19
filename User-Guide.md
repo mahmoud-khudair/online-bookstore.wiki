@@ -10,7 +10,7 @@
 - [Support and Contact](#8-Support-and-Contact)
 - [Glossary](#9-Glossary)
 
-## Introduction
+## 1. Introduction
 
 ### Overview of the Software
 This user guide provides detailed instructions on how to use the online bookstore platform. It covers all functionalities, from browsing books to managing user accounts and handling administrative tasks.
