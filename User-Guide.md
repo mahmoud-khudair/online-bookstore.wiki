@@ -1,4 +1,4 @@
-# Online Bookstore Platform User Guide
+# Online Bookstore User Guide
 
 ## Introduction
 
@@ -15,27 +15,27 @@ This guide is intended for all users of the online bookstore platform, including
 
 ### Description of the Main Interface Elements
 - **Header:** Contains the site logo, search bar, and navigation links (Home, Categories, Cart, Profile).
-- **Sidebar:** Provides quick links to book categories, bestsellers, and new arrivals.
-- **Main Content Area:** Displays book listings, details, and other dynamic content.
-- **Footer:** Includes contact information, terms of service, and social media links.
+- **Sidebar:** Provides quick links to book categories, bestsellers.
+- **Main Content Area:** Displays book listings, details.
+- **contact us:** Includes contact information, social media links.
 
 ### Explanation of Menus, Buttons, Icons, and Other Interactive Components
 - **Search Bar:** Allows users to search for books by title, author, or keyword.
 - **Cart Icon:** Displays the number of items in the shopping cart and links to the cart page.
 - **Profile Icon:** Links to user profile settings and account management.
 - **Add to Cart Button:** Adds selected books to the shopping cart.
-- **Category Links:** Navigate to specific book categories for browsing.
+
 
 ## Features and Functionality
 
 ### Detailed Explanations of Each Major Feature
 - **User Registration and Login:**
   - **Step 1:** Click on the "Sign Up" button.
-  - **Step 2:** Fill in the required information (name, email, password).
+  - **Step 2:** Fill (name, email, password).
   - **Step 3:** Click "Register" to create an account.
   - **Step 4:** Log in using your email and password.
 - **Browsing and Searching Books:**
-  - Use the search bar to find books by title, author, or keyword.
+  - Use the search bar to find books by the title.
   - Browse books by categories, authors, and genres via the sidebar.
 - **Managing the Shopping Cart:**
   - Add books to the cart using the "Add to Cart" button.
@@ -61,7 +61,7 @@ This guide is intended for all users of the online bookstore platform, including
 
 ### Explanation of Data Input Methods
 - **Manual Data Entry:** Users input information via forms (e.g., registration, profile updates, book details).
-- **File Uploads:** Admins can upload CSV files for bulk data entry.
+- **File Uploads:** Admins can upload files for data.
 
 ### Details on Exporting or Saving Data
 - **Exporting Orders:** Admins can export order details to CSV format for record-keeping.
@@ -114,6 +114,6 @@ This guide is intended for all users of the online bookstore platform, including
 ## Glossary
 
 ### Definitions of Key Terms
-- **Admin:** A user with full control over the platform.
-- **Customer:** A user who purchases books through the platform.
-- **Two-Factor Authentication (2FA):** An additional security layer requiring a second form of verification.
+- **Admin:** A user with full acsses in the platform.
+- **Customer:** A user who buy books via the platform.
+
