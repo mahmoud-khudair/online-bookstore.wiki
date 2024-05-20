@@ -82,8 +82,8 @@ This guide is intended for all users of the online bookstore platform, including
 
 ### Guides for Using Specific Functions
 - **Editing User Profile:**
-  - **Step 1:** Click on the profile icon.
-![Screenshot 2024-05-19 224242](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/a96d38c1-2614-4afb-bc9b-6fd1494c3134)
+  - **Step 1:** Click on the username.
+![Screenshot 2024-05-19 224242](https://github.com/mahmoud-khudair/online-bookstore/blob/main/profileview.png)
 
   - **Step 2:** Select "Edit Profile."
 ![Screenshot 2024-05-19 224317](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/6723ead6-6d60-4d3e-b310-8c0515081935)
