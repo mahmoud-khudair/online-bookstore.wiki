@@ -40,17 +40,24 @@ This guide is intended for all users of the online bookstore platform, including
 
 ### Detailed Explanations of Each Major Feature
 - **User Registration and Login:**
+
   - **Step 1:** Click on the "Sign Up" button.
+
 ![Screenshot 2024-05-19 223609](https://github.com/mahmoud-khudair/online-bookstore/blob/main/signup.png)
 
   - **Step 2:** Fill the user information.
+
 ![Screenshot 2024-05-19 223704](https://github.com/mahmoud-khudair/online-bookstore/blob/main/regit.png)
 
-  - **Step 3:** Click "Sign in" to create an account.
+
+- **Step 3:** Click "Sign in" to create an account.
+
 ![Screenshot 2024-05-19 223747](https://github.com/mahmoud-khudair/online-bookstore/blob/main/regitsign.png)
 
-  - **Step 4:** Log in using your email and password.
-![Screenshot 2024-05-19 223704](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/39b0f5ab-5e1b-457b-ae0b-b74fe33e618d)
+
+- **Step 4:** Log in using your email and password.
+
+![Screenshot 2024-05-19 223704](https://github.com/mahmoud-khudair/online-bookstore/blob/main/login11.png)
 
 - **Browsing and Searching Books:**
   - Use the search bar to find books by the title.
