@@ -68,7 +68,7 @@ This guide is intended for all users of the online bookstore platform, including
 
 - **Managing the Shopping Cart:**
   - Add books to the cart using the "Add to Cart" button.
-![Screenshot 2024-05-19 223938](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/ec17faa0-6089-4074-abad-87c3ffa19a77)
+![Screenshot 2024-05-19 223938](https://github.com/mahmoud-khudair/online-bookstore/blob/main/addtocart.png)
 
 
   - View the cart by clicking on the cart icon.
