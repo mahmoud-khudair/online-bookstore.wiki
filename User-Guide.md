@@ -92,7 +92,7 @@ This guide is intended for all users of the online bookstore platform, including
 
   - **Step 3:** Update personal information and save changes.
 
-![Screenshot 2024-05-19 223435](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/675a98b6-d80d-4b71-ad49-7cb94e7568d6)
+![Screenshot 2024-05-19 223435](https://github.com/mahmoud-khudair/online-bookstore/blob/main/profileeditt.png)
 
 ## 4. Data Input and Output
 
