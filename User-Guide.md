@@ -78,7 +78,7 @@ This guide is intended for all users of the online bookstore platform, including
 
   - Remove items.
 
-![Screenshot 2024-05-19 224053](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/a5cc7145-8a43-483c-8347-01ed1ac4b954)
+![Screenshot 2024-05-19 224053](https://github.com/mahmoud-khudair/online-bookstore/blob/main/cheackout.png)
 
 ### Guides for Using Specific Functions
 - **Editing User Profile:**
