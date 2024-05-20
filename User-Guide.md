@@ -64,7 +64,7 @@ This guide is intended for all users of the online bookstore platform, including
 ![Screenshot 2024-05-19 223835](https://github.com/mahmoud-khudair/online-bookstore/blob/main/searchbar.png)
 
   - Browse books by categories, authors, and genres via the sidebar.
-![Screenshot 2024-05-19 223905](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/a692ac8e-a188-48cc-821e-3be83dd05a66)
+![Screenshot 2024-05-19 223905](https://github.com/mahmoud-khudair/online-bookstore/blob/main/catagory.png)
 
 - **Managing the Shopping Cart:**
   - Add books to the cart using the "Add to Cart" button.
