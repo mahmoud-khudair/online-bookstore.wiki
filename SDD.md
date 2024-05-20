@@ -3,8 +3,9 @@
 - [system architecture](#2-system-architecture)
 - [design patterns and principles](#3-design-patterns-and-principles)
 - [data design](#4-data-design)
-- [user interface](#5-user-interface)
-- [dependency](#6-dependency)
+- [Wireframe](#5-Wireframe)
+- [UI](#6-UI)
+- [dependency](#7-dependency)
 
 # 1. Introduction
 
@@ -40,7 +41,7 @@ A database such as using SQL to manage book information and orders
 
 <img src ="https://github.com/mahmoud-khudair/online-bookstore/blob/main/erd_online%20bookstore.png?raw=true">
 
-# 5. user interface
+# 5. Wireframe
 ![Screenshot 2024-05-19 215421](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/9266f4ee-0733-4c3e-8b2b-b542952b687f)
 ![Screenshot 2024-05-19 215436](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/26d6574d-b744-43cd-a579-df576989a49f)
 ![Screenshot 2024-05-19 215505](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/284da6a9-baf8-418c-ba1d-1dcdde652218)
@@ -48,8 +49,10 @@ A database such as using SQL to manage book information and orders
 ![Screenshot 2024-05-19 215530](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/363ed9d5-a30b-479c-a734-e853d075e57e)
 ![Screenshot 2024-05-19 215543](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/af993281-fbaa-4e4e-a6ee-53923220db92)
 
+# 6. UI
 
-# 6. dependency
+
+# 7. dependency
 
 * **External Libraries:** 
 
