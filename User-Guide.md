@@ -73,7 +73,7 @@ This guide is intended for all users of the online bookstore platform, including
 
   - View the cart by clicking on the cart icon.
 
-![Screenshot 2024-05-19 224017](https://github.com/mahmoud-khudair/online-bookstore/assets/163840060/20f0b940-2017-47d6-bad7-ed3ddd89ace1)
+![Screenshot 2024-05-19 224017](https://github.com/mahmoud-khudair/online-bookstore/blob/main/cart.png)
 
 
   - Remove items.
